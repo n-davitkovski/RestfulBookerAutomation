@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5bceec99-b38f-4ae7-951c-64c631163060" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3NHcJ6BJ86pwR9m2ILllUIWYsPL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.AuthTests.authenticationWithEmptyPasswordTest.executor": "Run",
+    "JUnit.AuthTests.authenticationWithEmptyUsernameTest.executor": "Run",
+    "JUnit.AuthTests.authenticationWithInvalidCredentialsTest.executor": "Run",
+    "JUnit.AuthTests.authenticationWithInvalidPasswordTest.executor": "Run",
+    "JUnit.AuthTests.authenticationWithInvalidUsernameTest.executor": "Run",
+    "JUnit.AuthTests.authenticationWithMissingCredentialsTest.executor": "Run",
+    "JUnit.AuthTests.executor": "Run",
+    "JUnit.AuthTests.successfulAuthenticationTest.executor": "Run",
+    "JUnit.BookingCreateTests.createBookingWithValidDataTest.executor": "Run",
+    "JUnit.BookingCreateTests.createBookingWithZeroTotalPriceTest.executor": "Run",
+    "JUnit.BookingCreateTests.createBookingWithoutAdditionalNeedsTest.executor": "Run",
+    "JUnit.BookingDeleteTests.deleteBookingWithInvalidAuthenticationTest.executor": "Run",
+    "JUnit.BookingDeleteTests.deleteBookingWithValidAuthenticationTest.executor": "Run",
+    "JUnit.BookingDeleteTests.deleteBookingWithoutAuthenticationTest.executor": "Run",
+    "JUnit.BookingDeleteTests.deleteNonExistingBookingTest.executor": "Run",
+    "JUnit.BookingReadTests.getAllBookingsTest.executor": "Run",
+    "JUnit.BookingReadTests.getBookingByIdTest.executor": "Run",
+    "JUnit.BookingReadTests.getBookingWithInvalidIdTest.executor": "Run",
+    "JUnit.BookingReadTests.getBookingWithNonNumericIdTest.executor": "Run",
+    "JUnit.BookingTests.completeBookingLifecycleTest.executor": "Run",
+    "JUnit.BookingUpdateTests.updateBookingWithPatchTest.executor": "Run",
+    "JUnit.BookingUpdateTests.updateBookingWithPatchWithoutAuthenticationTest.executor": "Run",
+    "JUnit.BookingUpdateTests.updateBookingWithPutTest.executor": "Debug",
+    "JUnit.BookingUpdateTests.updateBookingWithoutAuthenticationTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithEmptyFirstNameTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithEmptyLastNameTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithInvalidCheckInDateTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithInvalidDateRangeTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithInvalidTotalPriceTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithMissingBookingDatesTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithMissingFirstNameTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithMissingLastNameTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithNegativeTotalPriceTest.executor": "Run",
+    "JUnit.BookingValidationTests.createBookingWithZeroTotalPriceTest.executor": "Run",
+    "JUnit.HealthCheckTests.verifyHealthCheckTest.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/Restful booker/RestfulBookerAPIAutomation/src/main/java/org/example/Main.java"
+  }
+}]]></component>
+  <component name="RunManager" selected="JUnit.BookingTests.completeBookingLifecycleTest">
+    <configuration name="BookingCreateTests.createBookingWithoutAdditionalNeedsTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="RestfulBookerAPIAutomation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.tests" />
+      <option name="MAIN_CLASS_NAME" value="org.example.tests.BookingCreateTests" />
+      <option name="METHOD_NAME" value="createBookingWithoutAdditionalNeedsTest" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookingTests.completeBookingLifecycleTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="RestfulBookerAPIAutomation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.tests" />
+      <option name="MAIN_CLASS_NAME" value="org.example.tests.BookingTests" />
+      <option name="METHOD_NAME" value="completeBookingLifecycleTest" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookingValidationTests.createBookingWithInvalidCheckInDateTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="RestfulBookerAPIAutomation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.tests" />
+      <option name="MAIN_CLASS_NAME" value="org.example.tests.BookingValidationTests" />
+      <option name="METHOD_NAME" value="createBookingWithInvalidCheckInDateTest" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookingValidationTests.createBookingWithInvalidDateRangeTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="RestfulBookerAPIAutomation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.tests" />
+      <option name="MAIN_CLASS_NAME" value="org.example.tests.BookingValidationTests" />
+      <option name="METHOD_NAME" value="createBookingWithInvalidDateRangeTest" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookingValidationTests.createBookingWithZeroTotalPriceTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="RestfulBookerAPIAutomation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.example.tests.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.example.tests" />
+      <option name="MAIN_CLASS_NAME" value="org.example.tests.BookingValidationTests" />
+      <option name="METHOD_NAME" value="createBookingWithZeroTotalPriceTest" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.BookingTests.completeBookingLifecycleTest" />
+        <item itemvalue="JUnit.BookingValidationTests.createBookingWithInvalidDateRangeTest" />
+        <item itemvalue="JUnit.BookingValidationTests.createBookingWithZeroTotalPriceTest" />
+        <item itemvalue="JUnit.BookingValidationTests.createBookingWithInvalidCheckInDateTest" />
+        <item itemvalue="JUnit.BookingCreateTests.createBookingWithoutAdditionalNeedsTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5bceec99-b38f-4ae7-951c-64c631163060" name="Changes" comment="" />
+      <created>1796907360541</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796907360541</updated>
+    </task>
+    <servers />
+  </component>
+</project>
