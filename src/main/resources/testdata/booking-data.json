@@ -1,0 +1,44 @@
+{
+  "validBooking": {
+    "firstname" : "James",
+    "lastname" : "Brown",
+    "totalprice" : 111,
+    "depositpaid" : true,
+    "bookingdates" : {
+      "checkin" : "2018-01-01",
+      "checkout" : "2019-01-01"
+    },
+    "additionalneeds" : "Breakfast"
+  },
+  "bookingWithoutFirstname": {
+    "lastname" : "Brown",
+    "totalprice" : 111,
+    "depositpaid" : true,
+    "bookingdates" : {
+      "checkin" : "2018-01-13",
+      "checkout" : "2019-01-13"
+    },
+    "additionalneeds" : "Breakfast"
+  },
+  "bookingWithoutLastname": {
+    "firstname" : "James",
+    "totalprice" : 111,
+    "depositpaid" : true,
+    "bookingdates" : {
+      "checkin" : "2018-01-14",
+      "checkout" : "2019-01-14"
+    },
+    "additionalneeds" : "Breakfast"
+  },
+  "bookingWithZeroPrice": {
+    "firstname" : "James",
+    "lastname" : "Brown",
+    "totalprice": 0,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2026-12-15",
+      "checkout": "2026-12-20"
+    },
+    "additionalneeds": "None"
+  }
+}
